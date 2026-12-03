@@ -16,8 +16,8 @@ test.beforeEach(({ page }) => {
 
 test('deve pode cadastrar um novo filme', async ({ page }) => {
 
-    //  é importante estar logado para poder cadastrar um filme, então vamos fazer o login antes de tudo
-
+    //  é importante estar logado para poder cadastrar um filme, 
+    
     await loginPage.visit()
     await loginPage.submit('admin@zombieplus.com', 'pwd123')
     await moviesPage.isLoggedIn()
