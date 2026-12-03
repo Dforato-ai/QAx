@@ -16,7 +16,7 @@ export class MoviesPage {
 
     async create(title, overview, company, release_year) {
 
-        await this.page.locator(a[href$="register"]).click()
+        await this.page.locator('a[href$="register"]').click()
 
 
     }
