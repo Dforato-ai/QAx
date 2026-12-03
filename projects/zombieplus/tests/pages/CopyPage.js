@@ -6,7 +6,7 @@ export class CopyPage {
     }
 
     async visit() {
-        await this.page.goto('http://localhost;3000')
+        await this.page.goto('http://localhost:3000')
     }
 
 
