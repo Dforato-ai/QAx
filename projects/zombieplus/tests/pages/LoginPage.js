@@ -15,8 +15,8 @@ export class LoginPage {
     async submit(email, password) {
         await this.page.getByPlaceholder('E-mail').fill(email)
         await this.page.getByPlaceholder('Senha').fill(password)
-        // await this.page.getByRole('button', { name: 'Entrar' }).click()
-        await this.page.getByText('Entrar').click()
+        await this.page.getByRole('button', { name: 'Entrar' }).click()
+       
     }
 
    
